@@ -34,7 +34,7 @@ async function loadPhotos (label = 'All') {
   for (const item of imgList) {
     const imgWrap = document.createElement('div');
     const img = document.createElement('img');
-    img.src = new URL(`../${item.path}`, import.meta.url).href;
+    img.src = new URL(`./${item.path}`, import.meta.url).href;
     img.alt = item.alt || '';
     img.loading = 'eager';
     img.decoding = 'async';
