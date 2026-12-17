@@ -1,0 +1,363 @@
+[
+  {
+    "path": "photos/001.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Edinburgh"
+    ]
+  },
+  {
+    "path": "photos/002.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Edinburgh"
+    ]
+  },
+  {
+    "path": "photos/003.jpg",
+    "labels": [
+      "Color",
+      "Digital",
+      "Edinburgh",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/004.jpg",
+    "labels": [
+      "Color",
+      "Digital",
+      "Edinburgh",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/005.jpg",
+    "labels": [
+      "Berlin",
+      "Color",
+      "Digital",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/006.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Selectronic S"
+    ]
+  },
+  {
+    "path": "photos/007.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Selectronic S"
+    ]
+  },
+  {
+    "path": "photos/008.jpg",
+    "labels": [
+      "Aarhus",
+      "Charmera",
+      "Color",
+      "Digital"
+    ]
+  },
+  {
+    "path": "photos/009.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Selectronic S"
+    ]
+  },
+  {
+    "path": "photos/010.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Selectronic S"
+    ]
+  },
+  {
+    "path": "photos/011.jpg",
+    "labels": [
+      "Aachen",
+      "Analog",
+      "Color",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/013.jpg",
+    "labels": [
+      "Aachen",
+      "Analog",
+      "Color",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/014.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/015.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/016.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/017.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Flash",
+      "Gold",
+      "Z-UP 80"
+    ]
+  },
+  {
+    "path": "photos/018.jpg",
+    "labels": [
+      "Color",
+      "Digital",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/019.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Edinburgh",
+      "Gold",
+      "Vitoret II"
+    ]
+  },
+  {
+    "path": "photos/020.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Maxxum 300si"
+    ]
+  },
+  {
+    "path": "photos/021.jpg",
+    "labels": [
+      "Aarhus",
+      "Color",
+      "Digital",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/022.jpg",
+    "labels": [
+      "Aarhus",
+      "Color",
+      "Digital",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/023.jpg",
+    "labels": [
+      "Color",
+      "Digital",
+      "Lego"
+    ]
+  },
+  {
+    "path": "photos/025.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Edinburgh",
+      "Gold",
+      "Vitoret II"
+    ]
+  },
+  {
+    "path": "photos/026.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Edinburgh",
+      "Gold",
+      "Vitoret II"
+    ]
+  },
+  {
+    "path": "photos/027.jpg",
+    "labels": [
+      "Aachen",
+      "Color",
+      "Concert",
+      "Digital",
+      "PowerShot"
+    ]
+  },
+  {
+    "path": "photos/028.jpg",
+    "labels": [
+      "Color",
+      "Concert",
+      "Digital",
+      "PowerShot"
+    ]
+  },
+  {
+    "path": "photos/029.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/030.jpg",
+    "labels": [
+      "Aarhus",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/031.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Colorplus",
+      "Marocco",
+      "MX"
+    ]
+  },
+  {
+    "path": "photos/032.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/033.jpg",
+    "labels": [
+      "Aachen",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/035.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Colorplus",
+      "Marocco",
+      "MX"
+    ]
+  },
+  {
+    "path": "photos/036.jpg",
+    "labels": [
+      "Aarhus",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/038.jpg",
+    "labels": [
+      "Aarhus",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/039.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Gold",
+      "Marocco",
+      "MX"
+    ]
+  },
+  {
+    "path": "photos/040.jpg",
+    "labels": [
+      "Aarhus",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/041.jpg",
+    "labels": [
+      "Analog",
+      "Color",
+      "Colorplus",
+      "Marocco",
+      "MX"
+    ]
+  },
+  {
+    "path": "photos/042.jpg",
+    "labels": [
+      "Aarhus",
+      "Analog",
+      "Color",
+      "MX",
+      "NC500"
+    ]
+  },
+  {
+    "path": "photos/043.jpg",
+    "labels": [
+      "Color",
+      "Digital",
+      "Dimage Z2"
+    ]
+  }
+]

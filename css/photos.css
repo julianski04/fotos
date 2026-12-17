@@ -1,0 +1,25 @@
+/* MOBILE */
+#photo_body{
+    column-count: 1;
+    column-gap: var(--margin);
+}
+
+/* TABLET ^ */
+@media (min-width: 768px) {
+    #photo_body{
+        column-count: 2;
+    }
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+img {
+    break-inside: avoid;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    padding-bottom: var(--margin);
+}

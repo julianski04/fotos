@@ -1,0 +1,42 @@
+#social {
+    display: flex;
+    justify-content: center;
+    height: 92vh;
+    font-size: 0.6rem;
+}
+
+#social div {
+    margin-top: 40vh;
+}
+
+#social i {
+    display: block;
+    text-align: center;
+}
+
+#cams {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 30vh;
+}
+
+span {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.material-symbols-rounded {
+    font-size: 2.5rem;
+    color: rgba(0, 0, 0, 0.4);
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 40
+}
+
+img {
+    width: 20vw;
+    box-shadow: 0 7px 7px var(--contrast-color);
+}
