@@ -28,7 +28,9 @@ async function loadLabels () {
 
     navigator.addEventListener('click', async () => {
       if (!photoBody) {
-        window.location.href = `/?label=${encodeURIComponent(label)}`;
+        const home = new URL('../', import.meta.url);
+        home.searchParams.set('label', label);
+        window.location.href = home.href;
         return;
       }
       setActiveLabel(navigator);
