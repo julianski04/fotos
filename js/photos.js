@@ -16,7 +16,6 @@ document.addEventListener('photo-filter', async (event) => {
 
 async function init () {
   allPhotos = await fetchPhotos();
-  console.log(allPhotos);
   const label = new URLSearchParams(location.search).get('label') || 'All';
   await loadPhotos(label);
 }
@@ -26,15 +25,13 @@ async function loadPhotos (label = 'All') {
   imgList = shuffleArray(imgList);
   if (imgList.length <= 0) {
     wall.innerHTML = '';
-    console.log('NO PHOTOS TO LOAD');
     return null;
   }
-  console.log('loading photos');
   const fragment = document.createDocumentFragment();
   for (const item of imgList) {
     const imgWrap = document.createElement('div');
     const img = document.createElement('img');
-    img.src = new URL(`./${item.path}`, import.meta.url).href;
+    img.src = new URL(`../${item.path}`, import.meta.url).href;
     img.alt = item.alt || '';
     img.loading = 'eager';
     img.decoding = 'async';
@@ -51,7 +48,6 @@ async function getPhotos (label) {
   let photos = [];
   if (!label || label === 'All') {
     photos = [...allPhotos];
-    console.log('getting all photos');
   } else {
     photos = allPhotos.filter(p => Array.isArray(p.labels) &&
     p.labels.includes(label));
