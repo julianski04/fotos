@@ -39,7 +39,7 @@ async function loadLabels () {
     navBar.appendChild(navigator);
   }
   const about = document.createElement('a');
-  about.href = new URL('../about.html', import.meta.url);
+  about.href = new URL('../about.html', import.meta.url).href;
   about.classList.add('label');
   about.innerHTML = '<h1>About</h1>';
   navBar.appendChild(about);
